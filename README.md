@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! I'm a Full Stack Developer from Pakistan.</h2>
+<h2 align="left">Hi 👋! I'm a Cross-Platform AI Engineer & Developer from Pakistan.</h2>
 
 ###
 
